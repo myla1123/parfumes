@@ -1,0 +1,549 @@
+body{
+background-color:rgba(255, 240, 247, 1);}
+*{
+margin: 0;
+padding: 0;
+
+}
+
+
+.headgreen{
+display: flex;
+font-family: "Manrope";
+background-color: rgba(171, 178, 73, 1);
+font-size: 10px;
+font-weight: 200px;
+align-items: center;
+justify-content: center;
+text-decoration: underline;
+width: 100%;
+height: 35px;
+}
+
+
+.headcover{
+display: flex;
+flex-direction: column;
+background-image: url(./IMG/Rectangle\ \(2\).png);
+background-size: cover;
+height: 100vh;
+background-position: center;
+align-items: center;
+font-family: "Manrope";
+font-weight: 600;
+font-size: 12px;
+}
+
+
+.headcover > div:first-child{
+display: flex;
+background-color: white;
+border-radius:50px ;
+width: 1360px;
+height: 58px;
+margin-top:24px ;
+justify-content: center;
+align-items: center;
+gap:24px ;
+
+}
+
+
+.headcover img{
+margin-left:350px ;
+margin-right: 350px;
+
+
+}
+
+
+.headcover div:last-child p{
+    font-family: "Crimson Text";
+    font-size: 80px;
+    font-weight: 100;
+color:white;
+text-align: center;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+}
+
+.headcover span{
+font-style: italic;
+ 
+
+
+}
+
+.headcover button{
+    border: none;
+    border-radius: 32px;
+    background: rgba(255, 255, 255, 1);
+    width: 216px;
+    height: 41px;
+    color: rgba(0, 0, 0, 1);
+    font-family: "Manrope";
+    font-size: 12px;
+    font-weight: 600;
+    top: 75%;
+left: 50%;
+transform: translate(-50%,-50%);
+position: absolute;
+}
+
+
+.partners p{
+    color: rgba(0, 0, 0, 1);
+    font-family: Manrope;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    margin-top: 80px;
+
+
+}
+.partners img{
+    transform: scale(0.5);
+    
+    
+    
+    }
+
+.partners div{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+margin-top: 10px;
+
+
+}
+
+
+
+.perfumes h2{
+    color: rgba(0, 0, 0, 1);
+    font-family: "Crimeson Text";
+    font-size: 40px;
+    font-weight: 200;
+    margin-top: 80px;
+    margin-bottom: 40px;
+
+
+
+}
+
+
+.perfumes h2 span{
+font-style: italic;
+
+
+}
+
+.perfumes{
+padding-left: 40px;
+padding-right:40px;
+}
+
+
+.perfumecards{
+display: flex;
+justify-content: space-between;
+
+}
+
+.card{
+text-align: center;
+position: relative;
+
+
+
+}
+
+.card h3{
+
+color: rgba(0, 0, 0, 1);
+ font-weight: 100;
+font-size: 20px;
+margin-top: 10px;
+margin-bottom:10px;
+}
+
+.card p{
+    font-family: Manrope;
+    font-size: 12px;
+    font-weight: 600;
+margin-bottom: 10px;
+ 
+}
+
+.card span{
+font-weight: 100;
+
+
+}
+
+.card img{
+display: block;
+
+
+
+}
+
+.onsale{
+    position: absolute;
+    border-radius: 999px;
+    background: rgba(232, 169, 76, 1);
+ border: none;
+ font-family: "Manrope";
+font-size: 12px;
+padding:8px;
+font-weight: 600;
+text-transform: uppercase;
+letter-spacing: 20%;
+top: 12px;
+right: 12px;
+}
+
+
+
+.button-shownow{
+    width: 316px;
+    height: 41px;
+ 
+padding: 12px 24px 12px 24px;
+color: rgba(0, 0, 0, 1);
+font-family: Manrope;
+font-size: 12px;
+background-color: rgba(171, 178, 73, 1);
+border: none;
+border-radius: 80px;
+font-weight: 600;
+margin-bottom:160px;
+}
+
+
+.dream{
+display: flex;
+
+
+
+}
+
+
+.dream img{
+padding-left: 40px;
+
+
+}
+
+
+.dream3{
+display: flex;
+justify-content: center;
+flex-direction: column;
+ align-content: center;
+align-items: center;
+margin-left:180px ;
+} 
+
+
+
+.dream3 p{
+    width: 368px;
+    font-family: Manrope;
+    font-size: 16px;
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: Manrope;
+font-size: 16px;
+line-height: 160%;
+}
+
+
+.dream3 h3{
+
+    font-family: "Crimson Text";
+    font-size: 40px;
+    font-weight: 100;
+    margin-bottom: 40px;
+}
+
+.dream3 h3 span{
+font-style: italic;
+
+
+}
+
+
+.yellowline{
+    background-color: rgba(232, 169, 76, 1);
+    display: flex;
+    justify-content: space-between;
+    margin: 0px;
+    padding: 0 px ;
+    margin-bottom: 80px;
+    margin-top: 80px;
+    align-items: center;
+}
+
+
+.yellowline h3{
+    color: rgba(0, 0, 0, 1);
+    font-family: "Crimson Text" ;
+    font-size: 40px;
+    font-weight: 100;
+    
+    
+}
+
+.yellowline h3 span{
+    font-style: italic;
+
+}
+
+.yellowline img{
+
+padding: 20px;
+    width: 40px;
+height: 40px;
+}
+
+.safe{
+    display: flex;
+flex-direction: row-reverse;
+justify-content: space-around;
+margin-bottom: 160px;
+}
+
+
+.safe h3 {
+padding-top: 200px;
+color: rgba(0, 0, 0, 1);
+font-family:"Crimson Text"  ;
+font-size: 40px;
+ padding-left: 20px;
+font-weight: 100;
+margin-bottom: 40px;
+
+}
+
+.safe h3 span{
+    font-style: italic;
+
+
+}
+
+.gridfeature{
+display: grid;
+grid-template-columns:1fr 1fr ;
+grid-template-rows: 1fr 1fr;
+gap: 47px;
+width: 666px;
+ 
+}
+
+.feature img {
+margin-bottom:12px ;
+
+
+
+}
+
+
+.feature h4{
+    margin-bottom: 12px;
+    font-family: "Manrope";
+font-size: 12px;
+font-weight: 600;
+text-transform: uppercase;
+}
+
+.feature p{
+    color: rgba(0, 0, 0, 1);
+font-family: "Manrope";
+font-size: 16px;
+font-weight: 400;
+ 
+}
+
+
+.reviewss h3{
+
+    font-family: "Crimson Text" ;
+font-size: 40px;
+font-weight: 100;
+text-align: center;
+}
+
+.reviewss span{
+    font-style: italic;
+
+
+}
+
+.review {
+background-color: white;
+padding: 40px;
+border-radius:16px ;
+width: 432px;
+height: 266px;
+}
+
+.review img:nth-of-type(2) {
+border-radius: 50%;
+
+}
+
+.review >p{
+    color: rgba(0, 0, 0, 1);
+    font-family: "Manrope";
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+.name{
+    font-family:"Crimson Text"  ;
+    font-size: 24px;
+    font-weight: 200;
+
+
+}
+
+.city{
+    color: rgba(0, 0, 0, 1);
+    font-family: Manrope;
+    font-size: 12px;
+    font-weight: 300;
+    text-transform: uppercase;
+
+}
+
+.carts{
+display: flex;
+gap: 32px;
+margin-top: 40px;
+margin-left: 40px;
+margin-right:40px;
+}
+
+
+.arrows{
+display: flex;
+justify-content: center;
+margin-top: 40px;
+gap: 16px;
+margin-bottom: 80px;
+}
+
+.footer{
+background-color:rgba(221, 98, 73, 1) ;
+border-radius: 16px;
+padding: 80px 40px 80px 40px;
+margin:0px 40px 40px 40px;
+
+}
+
+.footerform{
+    display: flex;
+flex-direction: column;
+margin-bottom:80px;
+
+}
+
+.footerform h3{
+    color: rgba(255, 255, 255, 1);
+    font-family: "Crimson Text";
+    font-size: 48px;
+    font-weight: 100;
+    padding-top: 40px;
+padding-bottom: 20px;
+
+
+
+}
+
+
+.footerform span{
+font-style: italic;
+ 
+
+
+}
+
+
+.footerform input{
+    border-radius: 32px;
+border: none
+;
+width: 366px;
+height: 38px;
+
+}
+
+
+
+.footerform button{
+padding:10px 24px   ;
+color: rgba(0, 0, 0, 1);
+font-family: "Manrope";
+font-size: 12px;
+border-radius: 32px;
+border: none;
+font-weight: 600;
+background-color: rgb(255, 255, 255);
+margin-left: 20px;
+}
+
+
+.columns {
+    display: flex;
+color:white;
+ gap: 40px;
+ 
+
+}
+
+
+.columns li{
+
+    font-family: "Manrope";
+    font-size: 16px;
+    list-style: none;
+    padding-bottom: 5px;
+
+}
+
+.columns h4{
+
+    font-family: "Crimson Text";
+    font-weight: 200;
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+
+
+
+.footetfootrr {
+    display: flex;
+color: white;
+ 
+gap:80px;
+justify-content: space-between;
+padding: 80px 0px 0px 0px;
+}
+
+.divfooterform{
+display: flex;
+gap: 300px;
+
+
+}
+ 
+
+
